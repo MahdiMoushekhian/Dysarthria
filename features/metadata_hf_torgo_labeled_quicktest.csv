@@ -1,0 +1,501 @@
+sample_id,transcription,speech_status,gender,duration,transcription_clean,speech_status_clean,gender_clean,duration_sec,num_words,utterance_type,audio_path,mic_type,exclusion_reason,is_valid,label_binary
+7163,the,healthy,male,3.45,the,healthy,male,3.45,1,word,MC01_1_arrayMic_0106.wav,arrayMic,,True,0
+63,write,healthy,female,3.45,write,healthy,female,3.45,1,word,FC01_1_arrayMic_0131.wav,arrayMic,,True,0
+12568,rate,dysarthria,male,1.98,rate,dysarthria,male,1.98,1,word,M04_2_arrayMic_0042.wav,arrayMic,,True,1
+4892,park,healthy,male,3.15,park,healthy,male,3.15,1,word,MC02_1_arrayMic_0085.wav,arrayMic,,True,0
+15789,We bought a brown chair,dysarthria,female,3.3,We bought a brown chair,dysarthria,female,3.3,5,sentence,F03_3_arrayMic_0184.wav,arrayMic,,True,1
+8697,Students watched as he got out,healthy,male,2.7,Students watched as he got out,healthy,male,2.7,6,sentence,MC03_1_arrayMic_0262.wav,arrayMic,,True,0
+3347,leaks,healthy,female,1.95,leaks,healthy,female,1.95,1,word,FC03_3_arrayMic_0098.wav,arrayMic,,True,0
+3438,fork,healthy,female,1.5,fork,healthy,female,1.5,1,word,FC03_3_arrayMic_0169.wav,arrayMic,,True,0
+14136,foxtrot,dysarthria,male,3.15,foxtrot,dysarthria,male,3.15,1,word,M03_2_arrayMic_0337.wav,arrayMic,,True,1
+14039,Swing your arm as high as you can,dysarthria,male,4.35,Swing your arm as high as you can,dysarthria,male,4.35,8,sentence,M03_2_arrayMic_0328.wav,arrayMic,,True,1
+15297,coupe,dysarthria,female,1.95,coupe,dysarthria,female,1.95,1,word,F04_1_arrayMic_0162.wav,arrayMic,,True,1
+4896,Just one side got wet,healthy,male,4.35,Just one side got wet,healthy,male,4.35,5,sentence,MC02_1_arrayMic_0128.wav,arrayMic,,True,0
+8560,Did dad do academic bidding,healthy,male,3.15,Did dad do academic bidding,healthy,male,3.15,5,sentence,MC03_1_arrayMic_0411.wav,arrayMic,,True,0
+1200,When you are through write a clean report,healthy,female,4.35,When you are through write a clean report,healthy,female,4.35,8,sentence,FC02_3_arrayMic_0755.wav,arrayMic,,True,0
+6607,We shelled clams for the chowder,healthy,male,4.65,We shelled clams for the chowder,healthy,male,4.65,6,sentence,MC01_3_arrayMic_0095.wav,arrayMic,,True,0
+6569,teach,healthy,male,2.4,teach,healthy,male,2.4,1,word,MC01_3_arrayMic_0368.wav,arrayMic,,True,0
+9982,eat,healthy,male,1.35,eat,healthy,male,1.35,1,word,MC04_1_arrayMic_0626.wav,arrayMic,,True,0
+14109,bubble,dysarthria,male,2.55,bubble,dysarthria,male,2.55,1,word,M03_2_arrayMic_0061.wav,arrayMic,,True,1
+14977,knot,dysarthria,female,2.85,knot,dysarthria,female,2.85,1,word,F04_2_arrayMic_0239.wav,arrayMic,,True,1
+6396,had,healthy,male,2.4,had,healthy,male,2.4,1,word,MC01_3_arrayMic_0281.wav,arrayMic,,True,0
+11425,floor,dysarthria,male,3.901,floor,dysarthria,male,3.901,1,word,M05_1_arrayMic_0025.wav,arrayMic,,True,1
+11363,left,dysarthria,male,3.994,left,dysarthria,male,3.994,1,word,M05_1_arrayMic_0032.wav,arrayMic,,True,1
+15860,rake,dysarthria,female,1.65,rake,dysarthria,female,1.65,1,word,F03_3_arrayMic_0131.wav,arrayMic,,True,1
+4844,floor,healthy,male,2.85,floor,healthy,male,2.85,1,word,MC02_1_arrayMic_0041.wav,arrayMic,,True,0
+5543,catch,healthy,male,1.95,catch,healthy,male,1.95,1,word,MC01_2_arrayMic_0273.wav,arrayMic,,True,0
+9710,The lack of heat compounded the tenant's grievances,healthy,male,3.45,The lack of heat compounded the tenant's grievances,healthy,male,3.45,8,sentence,MC04_2_arrayMic_0789.wav,arrayMic,,True,0
+8674,shin,healthy,male,1.35,shin,healthy,male,1.35,1,word,MC03_1_arrayMic_0536.wav,arrayMic,,True,0
+7899,This he added brought about petty jealousies and petty personal grievances,healthy,male,5.85,This he added brought about petty jealousies and petty personal grievances,healthy,male,5.85,11,sentence,MC03_2_arrayMic_0194.wav,arrayMic,,True,0
+13064,heart,dysarthria,male,1.65,heart,dysarthria,male,1.65,1,word,M01_3_arrayMic_0277.wav,arrayMic,,True,1
+7932,end,healthy,male,1.5,end,healthy,male,1.5,1,word,MC03_2_arrayMic_0281.wav,arrayMic,,True,0
+15476,jungle,dysarthria,female,1.95,jungle,dysarthria,female,1.95,1,word,F03_2_arrayMic_0022.wav,arrayMic,,True,1
+7248,back,healthy,male,2.85,back,healthy,male,2.85,1,word,MC01_1_arrayMic_0176.wav,arrayMic,,True,0
+9606,We have a big house,healthy,male,2.4,We have a big house,healthy,male,2.4,5,sentence,MC04_2_arrayMic_0697.wav,arrayMic,,True,0
+7718,rake,healthy,male,1.2,rake,healthy,male,1.2,1,word,MC03_2_arrayMic_0036.wav,arrayMic,,True,0
+5137,He further proposed grants of an unspecified sum for experimental hospitals,healthy,male,6.9,He further proposed grants of an unspecified sum for experimental hospitals,healthy,male,6.9,11,sentence,MC02_1_arrayMic_0263.wav,arrayMic,,True,0
+14166,lair,dysarthria,male,3.0,lair,dysarthria,male,3.0,1,word,M03_2_arrayMic_0326.wav,arrayMic,,True,1
+9546,sell,healthy,male,1.2,sell,healthy,male,1.2,1,word,MC04_2_arrayMic_0817.wav,arrayMic,,True,0
+15608,Where were you while we were away,dysarthria,female,3.0,Where were you while we were away,dysarthria,female,3.0,7,sentence,F03_2_arrayMic_0028.wav,arrayMic,,True,1
+14925,jungle,dysarthria,female,3.15,jungle,dysarthria,female,3.15,1,word,F04_2_arrayMic_0035.wav,arrayMic,,True,1
+6329,pet,healthy,male,2.25,pet,healthy,male,2.25,1,word,MC01_3_arrayMic_0140.wav,arrayMic,,True,0
+7892,They will take a wedding trip later,healthy,male,2.7,They will take a wedding trip later,healthy,male,2.7,7,sentence,MC03_2_arrayMic_0141.wav,arrayMic,,True,0
+13106,troop,dysarthria,male,2.85,troop,dysarthria,male,2.85,1,word,M01_3_arrayMic_0027.wav,arrayMic,,True,1
+5774,cash,healthy,male,1.8,cash,healthy,male,1.8,1,word,MC01_2_arrayMic_0304.wav,arrayMic,,True,0
+927,A good attitude is unbeatable,healthy,female,4.2,A good attitude is unbeatable,healthy,female,4.2,5,sentence,FC02_3_arrayMic_0199.wav,arrayMic,,True,0
+2492,Stimulating discussions keep students' attention,healthy,female,4.2,Stimulating discussions keep students' attention,healthy,female,4.2,5,sentence,FC03_2_arrayMic_0172.wav,arrayMic,,True,0
+6597,She will order the wine,healthy,male,3.45,She will order the wine,healthy,male,3.45,5,sentence,MC01_3_arrayMic_0305.wav,arrayMic,,True,0
+9434,hash,healthy,male,1.35,hash,healthy,male,1.35,1,word,MC04_2_arrayMic_0723.wav,arrayMic,,True,0
+1138,stretch,healthy,female,2.55,stretch,healthy,female,2.55,1,word,FC02_3_arrayMic_0332.wav,arrayMic,,True,0
+4649,That's what life is really all about,healthy,male,5.4,That's what life is really all about,healthy,male,5.4,7,sentence,MC02_2_arrayMic_0206.wav,arrayMic,,True,0
+13805,corn,dysarthria,female,1.5,corn,dysarthria,female,1.5,1,word,F01_1_arrayMic_0111.wav,arrayMic,,True,1
+15539,white,dysarthria,female,1.35,white,dysarthria,female,1.35,1,word,F03_2_arrayMic_0016.wav,arrayMic,,True,1
+13257,I looked up and noticed two old men,dysarthria,male,6.45,I looked up and noticed two old men,dysarthria,male,6.45,8,sentence,M01_3_arrayMic_0094.wav,arrayMic,,True,1
+11915,of,dysarthria,male,1.2,of,dysarthria,male,1.2,1,word,M02_1_arrayMic_0125.wav,arrayMic,,True,1
+4602,We bought a brown chair,healthy,male,4.5,We bought a brown chair,healthy,male,4.5,5,sentence,MC02_2_arrayMic_0097.wav,arrayMic,,True,0
+5135,gnaw,healthy,male,3.0,gnaw,healthy,male,3.0,1,word,MC02_1_arrayMic_0196.wav,arrayMic,,True,0
+16214,Twice each day he plays skillfully and with zest upon our little organ,dysarthria,female,11.4,Twice each day he plays skillfully and with zest upon our little organ,dysarthria,female,11.4,13,sentence,F03_1_arrayMic_0024.wav,arrayMic,,True,1
+14883,two,dysarthria,female,3.15,two,dysarthria,female,3.15,1,word,F04_2_arrayMic_0225.wav,arrayMic,,True,1
+4603,Biblical scholars argue history,healthy,male,4.65,Biblical scholars argue history,healthy,male,4.65,4,sentence,MC02_2_arrayMic_0237.wav,arrayMic,,True,0
+6283,Upgrade your status to reflect your wealth,healthy,male,4.65,Upgrade your status to reflect your wealth,healthy,male,4.65,7,sentence,MC01_3_arrayMic_0289.wav,arrayMic,,True,0
+5141,This was easy for us,healthy,male,4.05,This was easy for us,healthy,male,4.05,5,sentence,MC02_1_arrayMic_0163.wav,arrayMic,,True,0
+12063,fair,dysarthria,male,1.2,fair,dysarthria,male,1.2,1,word,M02_1_arrayMic_0016.wav,arrayMic,,True,1
+14910,papa,dysarthria,female,2.85,papa,dysarthria,female,2.85,1,word,F04_2_arrayMic_0130.wav,arrayMic,,True,1
+7916,Look for pockets of black sand,healthy,male,3.15,Look for pockets of black sand,healthy,male,3.15,6,sentence,MC03_2_arrayMic_0256.wav,arrayMic,,True,0
+713,Look for pockets of black sand,healthy,female,3.9,Look for pockets of black sand,healthy,female,3.9,6,sentence,FC02_3_arrayMic_0615.wav,arrayMic,,True,0
+14947,This is a period of transition for me,dysarthria,female,4.8,This is a period of transition for me,dysarthria,female,4.8,8,sentence,F04_2_arrayMic_0126.wav,arrayMic,,True,1
+858,We selected places where families will be welcome,healthy,female,5.1,We selected places where families will be welcome,healthy,female,5.1,8,sentence,FC02_3_arrayMic_0278.wav,arrayMic,,True,0
+7909,Pete,healthy,male,1.35,Pete,healthy,male,1.35,1,word,MC03_2_arrayMic_0108.wav,arrayMic,,True,0
+10142,lima,healthy,male,1.35,lima,healthy,male,1.35,1,word,MC04_1_arrayMic_0350.wav,arrayMic,,True,0
+1435,lip,healthy,female,2.1,lip,healthy,female,2.1,1,word,FC02_3_arrayMic_0517.wav,arrayMic,,True,0
+8207,ship,healthy,male,1.8,ship,healthy,male,1.8,1,word,MC03_1_arrayMic_0088.wav,arrayMic,,True,0
+3922,glow,healthy,female,2.1,glow,healthy,female,2.1,1,word,FC03_1_arrayMic_0067.wav,arrayMic,,True,0
+13793,rake,dysarthria,female,3.3,rake,dysarthria,female,3.3,1,word,F01_1_arrayMic_0037.wav,arrayMic,,True,1
+6505,He noted the fact carefully,healthy,male,3.45,He noted the fact carefully,healthy,male,3.45,5,sentence,MC01_3_arrayMic_0245.wav,arrayMic,,True,0
+7268,swore,healthy,male,3.75,swore,healthy,male,3.75,1,word,MC01_1_arrayMic_0116.wav,arrayMic,,True,0
+7250,deer,healthy,male,3.3,deer,healthy,male,3.3,1,word,MC01_1_arrayMic_0247.wav,arrayMic,,True,0
+7308,Day after day some new episode is reported,healthy,male,6.3,Day after day some new episode is reported,healthy,male,6.3,8,sentence,MC01_1_arrayMic_0314.wav,arrayMic,,True,0
+14193,sigh,dysarthria,male,3.0,sigh,dysarthria,male,3.0,1,word,M03_2_arrayMic_0232.wav,arrayMic,,True,1
+10339,witch,healthy,male,1.5,witch,healthy,male,1.5,1,word,MC04_1_arrayMic_0483.wav,arrayMic,,True,0
+9984,pork,healthy,male,2.1,pork,healthy,male,2.1,1,word,MC04_1_arrayMic_0601.wav,arrayMic,,True,0
+7962,rid,healthy,male,1.2,rid,healthy,male,1.2,1,word,MC03_2_arrayMic_0021.wav,arrayMic,,True,0
+9556,renter,healthy,male,1.35,renter,healthy,male,1.35,1,word,MC04_2_arrayMic_0682.wav,arrayMic,,True,0
+1235,pitting,healthy,female,3.15,pitting,healthy,female,3.15,1,word,FC02_3_arrayMic_0068.wav,arrayMic,,True,0
+7080,sigh,healthy,male,3.15,sigh,healthy,male,3.15,1,word,MC01_1_arrayMic_0202.wav,arrayMic,,True,0
+14812,I scrubbed the floors thoroughly,dysarthria,female,4.5,I scrubbed the floors thoroughly,dysarthria,female,4.5,5,sentence,F04_2_arrayMic_0019.wav,arrayMic,,True,1
+864,lake,healthy,female,2.25,lake,healthy,female,2.25,1,word,FC02_3_arrayMic_0258.wav,arrayMic,,True,0
+13040,Just one side got wet,dysarthria,male,4.65,Just one side got wet,dysarthria,male,4.65,5,sentence,M01_3_arrayMic_0086.wav,arrayMic,,True,1
+7277,delta,healthy,male,3.3,delta,healthy,male,3.3,1,word,MC01_1_arrayMic_0239.wav,arrayMic,,True,0
+2541,menu,healthy,female,2.25,menu,healthy,female,2.25,1,word,FC03_2_arrayMic_0219.wav,arrayMic,,True,0
+13007,back,dysarthria,male,2.25,back,dysarthria,male,2.25,1,word,M01_3_arrayMic_0044.wav,arrayMic,,True,1
+12921,chair,dysarthria,male,2.55,chair,dysarthria,male,2.55,1,word,M04_1_arrayMic_0061.wav,arrayMic,,True,1
+5049,four,healthy,male,3.45,four,healthy,male,3.45,1,word,MC02_1_arrayMic_0134.wav,arrayMic,,True,0
+4601,shed,healthy,male,3.3,shed,healthy,male,3.3,1,word,MC02_2_arrayMic_0168.wav,arrayMic,,True,0
+12949,swore,dysarthria,male,2.25,swore,dysarthria,male,2.25,1,word,M04_1_arrayMic_0050.wav,arrayMic,,True,1
+6534,The staff deserves a lot of credit working down here under real obstacles,healthy,male,6.45,The staff deserves a lot of credit working down here under real obstacles,healthy,male,6.45,13,sentence,MC01_3_arrayMic_0304.wav,arrayMic,,True,0
+12390,Where were you while we were away,dysarthria,male,9.29,Where were you while we were away,dysarthria,male,9.29,7,sentence,M04_2_arrayMic_0190.wav,arrayMic,,True,1
+14113,air,dysarthria,male,2.7,air,dysarthria,male,2.7,1,word,M03_2_arrayMic_0010.wav,arrayMic,,True,1
+11338,up,dysarthria,male,2.322,up,dysarthria,male,2.322,1,word,M05_1_arrayMic_0008.wav,arrayMic,,True,1
+3911,beta,healthy,female,1.8,beta,healthy,female,1.8,1,word,FC03_1_arrayMic_0086.wav,arrayMic,,True,0
+939,sin,healthy,female,2.55,sin,healthy,female,2.55,1,word,FC02_3_arrayMic_0157.wav,arrayMic,,True,0
+3938,shy,healthy,female,2.4,shy,healthy,female,2.4,1,word,FC03_1_arrayMic_0379.wav,arrayMic,,True,0
+12460,beat,dysarthria,male,1.49,beat,dysarthria,male,1.49,1,word,M04_2_arrayMic_0112.wav,arrayMic,,True,1
+6583,Eat your raisins outdoors on the porch steps,healthy,male,4.8,Eat your raisins outdoors on the porch steps,healthy,male,4.8,8,sentence,MC01_3_arrayMic_0255.wav,arrayMic,,True,0
+1192,Hiring the wife for one's company may win her taxaided retirement income,healthy,female,6.9,Hiring the wife for one's company may win her taxaided retirement income,healthy,female,6.9,12,sentence,FC02_3_arrayMic_0775.wav,arrayMic,,True,0
+3380,cat,healthy,female,1.35,cat,healthy,female,1.35,1,word,FC03_3_arrayMic_0009.wav,arrayMic,,True,0
+9900,bread,healthy,male,1.5,bread,healthy,male,1.5,1,word,MC04_1_arrayMic_0450.wav,arrayMic,,True,0
+13228,The dolphins swam around our boat,dysarthria,male,7.05,The dolphins swam around our boat,dysarthria,male,7.05,6,sentence,M01_3_arrayMic_0174.wav,arrayMic,,True,1
+2808,We have an excellent team,healthy,female,3.0,We have an excellent team,healthy,female,3.0,5,sentence,FC03_2_arrayMic_0052.wav,arrayMic,,True,0
+3737,The books are very expensive,healthy,female,3.75,The books are very expensive,healthy,female,3.75,5,sentence,FC03_1_arrayMic_0369.wav,arrayMic,,True,0
+3679,Why yell or worry over silly items,healthy,female,4.95,Why yell or worry over silly items,healthy,female,4.95,7,sentence,FC03_1_arrayMic_0149.wav,arrayMic,,True,0
+15773,pit,dysarthria,female,2.25,pit,dysarthria,female,2.25,1,word,F03_3_arrayMic_0020.wav,arrayMic,,True,1
+7298,feet,healthy,male,3.45,feet,healthy,male,3.45,1,word,MC01_1_arrayMic_0091.wav,arrayMic,,True,0
+6616,reap,healthy,male,2.4,reap,healthy,male,2.4,1,word,MC01_3_arrayMic_0198.wav,arrayMic,,True,0
+14968,The little schoolhouse stood empty,dysarthria,female,5.7,The little schoolhouse stood empty,dysarthria,female,5.7,5,sentence,F04_2_arrayMic_0148.wav,arrayMic,,True,1
+14078,The wait for work can be very long,dysarthria,male,4.8,The wait for work can be very long,dysarthria,male,4.8,8,sentence,M03_2_arrayMic_0404.wav,arrayMic,,True,1
+326,We gathered shells on the beach,healthy,female,4.05,We gathered shells on the beach,healthy,female,4.05,6,sentence,FC02_2_arrayMic_0259.wav,arrayMic,,True,0
+2757,Her classical performance gained critical acclaim,healthy,female,5.1,Her classical performance gained critical acclaim,healthy,female,5.1,6,sentence,FC03_2_arrayMic_0374.wav,arrayMic,,True,0
+7148,chair,healthy,male,3.15,chair,healthy,male,3.15,1,word,MC01_1_arrayMic_0029.wav,arrayMic,,True,0
+6448,cheese,healthy,male,3.0,cheese,healthy,male,3.0,1,word,MC01_3_arrayMic_0091.wav,arrayMic,,True,0
+5628,neat,healthy,male,2.25,neat,healthy,male,2.25,1,word,MC01_2_arrayMic_0078.wav,arrayMic,,True,0
+14261,leak,dysarthria,male,3.0,leak,dysarthria,male,3.0,1,word,M03_2_arrayMic_0289.wav,arrayMic,,True,1
+15799,night,dysarthria,female,2.4,night,dysarthria,female,2.4,1,word,F03_3_arrayMic_0011.wav,arrayMic,,True,1
+3964,rate,healthy,female,2.4,rate,healthy,female,2.4,1,word,FC03_1_arrayMic_0010.wav,arrayMic,,True,0
+8264,group,healthy,male,1.35,group,healthy,male,1.35,1,word,MC03_1_arrayMic_0140.wav,arrayMic,,True,0
+3400,leak,healthy,female,1.5,leak,healthy,female,1.5,1,word,FC03_3_arrayMic_0116.wav,arrayMic,,True,0
+9643,ball,healthy,male,1.2,ball,healthy,male,1.2,1,word,MC04_2_arrayMic_1009.wav,arrayMic,,True,0
+8581,leak,healthy,male,1.05,leak,healthy,male,1.05,1,word,MC03_1_arrayMic_0269.wav,arrayMic,,True,0
+1449,vamp,healthy,female,2.25,vamp,healthy,female,2.25,1,word,FC02_3_arrayMic_0817.wav,arrayMic,,True,0
+14036,cheer,dysarthria,male,3.15,cheer,dysarthria,male,3.15,1,word,M03_2_arrayMic_0174.wav,arrayMic,,True,1
+1511,leak,healthy,female,2.4,leak,healthy,female,2.4,1,word,FC02_3_arrayMic_0291.wav,arrayMic,,True,0
+14154,Jane may earn more money by working hard,dysarthria,male,4.95,Jane may earn more money by working hard,dysarthria,male,4.95,8,sentence,M03_2_arrayMic_0135.wav,arrayMic,,True,1
+3274,waste,healthy,female,1.8,waste,healthy,female,1.8,1,word,FC03_3_arrayMic_0174.wav,arrayMic,,True,0
+15766,bitten,dysarthria,female,1.5,bitten,dysarthria,female,1.5,1,word,F03_3_arrayMic_0124.wav,arrayMic,,True,1
+13747,feed,dysarthria,female,1.5,feed,dysarthria,female,1.5,1,word,F01_1_arrayMic_0115.wav,arrayMic,,True,1
+7161,mut,healthy,male,3.15,mut,healthy,male,3.15,1,word,MC01_1_arrayMic_0175.wav,arrayMic,,True,0
+6614,Addition and subtraction are learned skills,healthy,male,5.4,Addition and subtraction are learned skills,healthy,male,5.4,6,sentence,MC01_3_arrayMic_0004.wav,arrayMic,,True,0
+843,leap,healthy,female,2.25,leap,healthy,female,2.25,1,word,FC02_3_arrayMic_0541.wav,arrayMic,,True,0
+13048,Where were you while we were away,dysarthria,male,5.85,Where were you while we were away,dysarthria,male,5.85,7,sentence,M01_3_arrayMic_0035.wav,arrayMic,,True,1
+12475,forward,dysarthria,male,2.1,forward,dysarthria,male,2.1,1,word,M04_2_arrayMic_0273.wav,arrayMic,,True,1
+5824,coat,healthy,male,1.2,coat,healthy,male,1.2,1,word,MC01_2_arrayMic_0362.wav,arrayMic,,True,0
+8664,ship,healthy,male,1.5,ship,healthy,male,1.5,1,word,MC03_1_arrayMic_0554.wav,arrayMic,,True,0
+4950,and,healthy,male,3.15,and,healthy,male,3.15,1,word,MC02_1_arrayMic_0297.wav,arrayMic,,True,0
+8478,fee,healthy,male,2.1,fee,healthy,male,2.1,1,word,MC03_1_arrayMic_0079.wav,arrayMic,,True,0
+9726,Well he is nearly ninetythree years old,healthy,male,4.05,Well he is nearly ninetythree years old,healthy,male,4.05,7,sentence,MC04_1_arrayMic_0105.wav,arrayMic,,True,0
+8678,uniform,healthy,male,1.8,uniform,healthy,male,1.8,1,word,MC03_1_arrayMic_0439.wav,arrayMic,,True,0
+14084,Both injuries were to the same leg,dysarthria,male,4.35,Both injuries were to the same leg,dysarthria,male,4.35,7,sentence,M03_2_arrayMic_0361.wav,arrayMic,,True,1
+13132,Carl lives in a lively home,dysarthria,male,4.8,Carl lives in a lively home,dysarthria,male,4.8,6,sentence,M01_3_arrayMic_0262.wav,arrayMic,,True,1
+445,four,healthy,female,3.3,four,healthy,female,3.3,1,word,FC02_2_arrayMic_0200.wav,arrayMic,,True,0
+10115,hand,healthy,male,1.35,hand,healthy,male,1.35,1,word,MC04_1_arrayMic_0392.wav,arrayMic,,True,0
+9390,The legislature met to judge the state of public education,healthy,male,4.35,The legislature met to judge the state of public education,healthy,male,4.35,10,sentence,MC04_2_arrayMic_0775.wav,arrayMic,,True,0
+12046,write,dysarthria,male,1.5,write,dysarthria,male,1.5,1,word,M02_1_arrayMic_0175.wav,arrayMic,,True,1
+771,hold,healthy,female,2.4,hold,healthy,female,2.4,1,word,FC02_3_arrayMic_0649.wav,arrayMic,,True,0
+15,one,healthy,female,3.15,one,healthy,female,3.15,1,word,FC01_1_arrayMic_0122.wav,arrayMic,,True,0
+6555,pat,healthy,male,2.85,pat,healthy,male,2.85,1,word,MC01_3_arrayMic_0232.wav,arrayMic,,True,0
+2826,back,healthy,female,1.2,back,healthy,female,1.2,1,word,FC03_2_arrayMic_0186.wav,arrayMic,,True,0
+3396,ate,healthy,female,1.95,ate,healthy,female,1.95,1,word,FC03_3_arrayMic_0029.wav,arrayMic,,True,0
+7348,bitten,healthy,male,3.75,bitten,healthy,male,3.75,1,word,MC01_1_arrayMic_0308.wav,arrayMic,,True,0
+8389,rake,healthy,male,1.65,rake,healthy,male,1.65,1,word,MC03_1_arrayMic_0019.wav,arrayMic,,True,0
+7209,knee,healthy,male,3.6,knee,healthy,male,3.6,1,word,MC01_1_arrayMic_0119.wav,arrayMic,,True,0
+1368,pretty,healthy,female,2.85,pretty,healthy,female,2.85,1,word,FC02_3_arrayMic_0062.wav,arrayMic,,True,0
+834,member,healthy,female,2.4,member,healthy,female,2.4,1,word,FC02_3_arrayMic_0443.wav,arrayMic,,True,0
+595,bit,healthy,female,3.15,bit,healthy,female,3.15,1,word,FC02_3_arrayMic_0029.wav,arrayMic,,True,0
+13242,mike,dysarthria,male,1.95,mike,dysarthria,male,1.95,1,word,M01_3_arrayMic_0214.wav,arrayMic,,True,1
+4999,ate,healthy,male,3.3,ate,healthy,male,3.3,1,word,MC02_1_arrayMic_0168.wav,arrayMic,,True,0
+12556,I can,dysarthria,male,6.14,I can,dysarthria,male,6.14,2,sentence,M04_2_arrayMic_0039.wav,arrayMic,,True,1
+2703,shot,healthy,female,2.25,shot,healthy,female,2.25,1,word,FC03_2_arrayMic_0242.wav,arrayMic,,True,0
+7750,bunch,healthy,male,1.35,bunch,healthy,male,1.35,1,word,MC03_2_arrayMic_0224.wav,arrayMic,,True,0
+2531,snake,healthy,female,1.8,snake,healthy,female,1.8,1,word,FC03_2_arrayMic_0222.wav,arrayMic,,True,0
+5858,old,healthy,male,1.5,old,healthy,male,1.5,1,word,MC01_2_arrayMic_0245.wav,arrayMic,,True,0
+8554,whisky,healthy,male,1.5,whisky,healthy,male,1.5,1,word,MC03_1_arrayMic_0417.wav,arrayMic,,True,0
+553,spark,healthy,female,3.45,spark,healthy,female,3.45,1,word,FC02_2_arrayMic_0094.wav,arrayMic,,True,0
+7912,leak,healthy,male,1.35,leak,healthy,male,1.35,1,word,MC03_2_arrayMic_0244.wav,arrayMic,,True,0
+8633,My sister made the flowered curtains,healthy,male,3.3,My sister made the flowered curtains,healthy,male,3.3,6,sentence,MC03_1_arrayMic_0226.wav,arrayMic,,True,0
+3839,train,healthy,female,1.95,train,healthy,female,1.95,1,word,FC03_1_arrayMic_0008.wav,arrayMic,,True,0
+11589,hotel,dysarthria,male,3.9,hotel,dysarthria,male,3.9,1,word,M02_2_arrayMic_0177.wav,arrayMic,,True,1
+9737,All the big baseball players get traded,healthy,male,3.15,All the big baseball players get traded,healthy,male,3.15,7,sentence,MC04_1_arrayMic_0251.wav,arrayMic,,True,0
+3429,The new highway is straight and empty,healthy,female,3.15,The new highway is straight and empty,healthy,female,3.15,7,sentence,FC03_3_arrayMic_0193.wav,arrayMic,,True,0
+2737,fork,healthy,female,2.4,fork,healthy,female,2.4,1,word,FC03_2_arrayMic_0239.wav,arrayMic,,True,0
+15880,sew,dysarthria,female,3.15,sew,dysarthria,female,3.15,1,word,F03_3_arrayMic_0080.wav,arrayMic,,True,1
+16247,ate,dysarthria,female,0.9,ate,dysarthria,female,0.9,1,word,F03_1_arrayMic_0143.wav,arrayMic,,True,1
+14973,knot,dysarthria,female,2.4,knot,dysarthria,female,2.4,1,word,F04_2_arrayMic_0212.wav,arrayMic,,True,1
+15307,group,dysarthria,female,1.5,group,dysarthria,female,1.5,1,word,F04_1_arrayMic_0153.wav,arrayMic,,True,1
+1151,hatch,healthy,female,2.25,hatch,healthy,female,2.25,1,word,FC02_3_arrayMic_0529.wav,arrayMic,,True,0
+5814,witch,healthy,male,2.1,witch,healthy,male,2.1,1,word,MC01_2_arrayMic_0114.wav,arrayMic,,True,0
+7970,dread,healthy,male,1.2,dread,healthy,male,1.2,1,word,MC03_2_arrayMic_0022.wav,arrayMic,,True,0
+7908,pit,healthy,male,1.2,pit,healthy,male,1.2,1,word,MC03_2_arrayMic_0177.wav,arrayMic,,True,0
+10160,troop,healthy,male,1.95,troop,healthy,male,1.95,1,word,MC04_1_arrayMic_0124.wav,arrayMic,,True,0
+5652,I loved every minute of it,healthy,male,3.15,I loved every minute of it,healthy,male,3.15,6,sentence,MC01_2_arrayMic_0324.wav,arrayMic,,True,0
+13839,feed,dysarthria,female,0.9,feed,dysarthria,female,0.9,1,word,F01_1_arrayMic_0117.wav,arrayMic,,True,1
+5844,He asked you for a loan,healthy,male,2.85,He asked you for a loan,healthy,male,2.85,6,sentence,MC01_2_arrayMic_0298.wav,arrayMic,,True,0
+10092,four,healthy,male,1.5,four,healthy,male,1.5,1,word,MC04_1_arrayMic_0166.wav,arrayMic,,True,0
+1419,mold,healthy,female,1.8,mold,healthy,female,1.8,1,word,FC02_3_arrayMic_0870.wav,arrayMic,,True,0
+12353,sleep,dysarthria,male,2.47,sleep,dysarthria,male,2.47,1,word,M04_2_arrayMic_0260.wav,arrayMic,,True,1
+3364,The store serves meals every day,healthy,female,3.0,The store serves meals every day,healthy,female,3.0,6,sentence,FC03_3_arrayMic_0157.wav,arrayMic,,True,0
+10249,meat,healthy,male,2.1,meat,healthy,male,2.1,1,word,MC04_1_arrayMic_0122.wav,arrayMic,,True,0
+6455,pull,healthy,male,2.4,pull,healthy,male,2.4,1,word,MC01_3_arrayMic_0402.wav,arrayMic,,True,0
+11686,seeds,dysarthria,male,4.05,seeds,dysarthria,male,4.05,1,word,M02_2_arrayMic_0101.wav,arrayMic,,True,1
+8238,lip,healthy,male,2.1,lip,healthy,male,2.1,1,word,MC03_1_arrayMic_0596.wav,arrayMic,,True,0
+2574,liquor,healthy,female,2.4,liquor,healthy,female,2.4,1,word,FC03_2_arrayMic_0062.wav,arrayMic,,True,0
+13636,right,dysarthria,male,3.9,right,dysarthria,male,3.9,1,word,M01_1_arrayMic_0068.wav,arrayMic,,True,1
+4592,spit,healthy,male,3.0,spit,healthy,male,3.0,1,word,MC02_2_arrayMic_0045.wav,arrayMic,,True,0
+15310,The islands are sparsely populated,dysarthria,female,3.45,The islands are sparsely populated,dysarthria,female,3.45,5,sentence,F04_1_arrayMic_0166.wav,arrayMic,,True,1
+11597,fat,dysarthria,male,3.3,fat,dysarthria,male,3.3,1,word,M02_2_arrayMic_0203.wav,arrayMic,,True,1
+2525,Help Greg to pick a peck of potatoes,healthy,female,4.8,Help Greg to pick a peck of potatoes,healthy,female,4.8,8,sentence,FC03_2_arrayMic_0097.wav,arrayMic,,True,0
+15800,Each one volunteered to jump first,dysarthria,female,2.85,Each one volunteered to jump first,dysarthria,female,2.85,6,sentence,F03_3_arrayMic_0058.wav,arrayMic,,True,1
+697,steak,healthy,female,2.55,steak,healthy,female,2.55,1,word,FC02_3_arrayMic_0572.wav,arrayMic,,True,0
+1244,We shelled clams for the chowder,healthy,female,4.35,We shelled clams for the chowder,healthy,female,4.35,6,sentence,FC02_3_arrayMic_0622.wav,arrayMic,,True,0
+921,bowl,healthy,female,2.4,bowl,healthy,female,2.4,1,word,FC02_3_arrayMic_0865.wav,arrayMic,,True,0
+42,corn,healthy,female,3.45,corn,healthy,female,3.45,1,word,FC01_1_arrayMic_0018.wav,arrayMic,,True,0
+9443,Regular attendance is seldom required,healthy,male,3.15,Regular attendance is seldom required,healthy,male,3.15,5,sentence,MC04_2_arrayMic_0929.wav,arrayMic,,True,0
+14286,dart,dysarthria,male,3.0,dart,dysarthria,male,3.0,1,word,M03_2_arrayMic_0283.wav,arrayMic,,True,1
+400,When he speaks his voice is just a bit cracked and quivers a trifle,healthy,female,6.3,When he speaks his voice is just a bit cracked and quivers a trifle,healthy,female,6.3,14,sentence,FC02_2_arrayMic_0015.wav,arrayMic,,True,0
+3789,hat,healthy,female,2.25,hat,healthy,female,2.25,1,word,FC03_1_arrayMic_0292.wav,arrayMic,,True,0
+10250,swarm,healthy,male,1.65,swarm,healthy,male,1.65,1,word,MC04_1_arrayMic_0106.wav,arrayMic,,True,0
+9526,six,healthy,male,1.35,six,healthy,male,1.35,1,word,MC04_2_arrayMic_0711.wav,arrayMic,,True,0
+410,He will allow a rare lie,healthy,female,4.35,He will allow a rare lie,healthy,female,4.35,6,sentence,FC02_2_arrayMic_0215.wav,arrayMic,,True,0
+7160,beta,healthy,male,3.15,beta,healthy,male,3.15,1,word,MC01_1_arrayMic_0081.wav,arrayMic,,True,0
+3822,Bright sunshine shimmers on the ocean,healthy,female,4.65,Bright sunshine shimmers on the ocean,healthy,female,4.65,6,sentence,FC03_1_arrayMic_0179.wav,arrayMic,,True,0
+7799,Those people are much quicker than I am,healthy,male,3.0,Those people are much quicker than I am,healthy,male,3.0,8,sentence,MC03_2_arrayMic_0167.wav,arrayMic,,True,0
+3916,for,healthy,female,2.7,for,healthy,female,2.7,1,word,FC03_1_arrayMic_0119.wav,arrayMic,,True,0
+12946,go,dysarthria,male,2.85,go,dysarthria,male,2.85,1,word,M04_1_arrayMic_0058.wav,arrayMic,,True,1
+5157,grow,healthy,male,2.55,grow,healthy,male,2.55,1,word,MC02_1_arrayMic_0019.wav,arrayMic,,True,0
+1465,He can't abide mistakes in his own game,healthy,female,4.5,He can't abide mistakes in his own game,healthy,female,4.5,8,sentence,FC02_3_arrayMic_0769.wav,arrayMic,,True,0
+14843,fat,dysarthria,female,2.4,fat,dysarthria,female,2.4,1,word,F04_2_arrayMic_0092.wav,arrayMic,,True,1
+14060,yes,dysarthria,male,2.55,yes,dysarthria,male,2.55,1,word,M03_2_arrayMic_0227.wav,arrayMic,,True,1
+818,bunch,healthy,female,2.1,bunch,healthy,female,2.1,1,word,FC02_3_arrayMic_0531.wav,arrayMic,,True,0
+1157,This he added brought about petty jealousies and petty personal grievances,healthy,female,6.9,This he added brought about petty jealousies and petty personal grievances,healthy,female,6.9,11,sentence,FC02_3_arrayMic_0638.wav,arrayMic,,True,0
+11702,pat,dysarthria,male,4.5,pat,dysarthria,male,4.5,1,word,M02_2_arrayMic_0094.wav,arrayMic,,True,1
+452,sprinkle,healthy,female,3.3,sprinkle,healthy,female,3.3,1,word,FC02_2_arrayMic_0143.wav,arrayMic,,True,0
+311,sleep,healthy,female,2.7,sleep,healthy,female,2.7,1,word,FC02_2_arrayMic_0243.wav,arrayMic,,True,0
+458,I just try to do my best,healthy,female,3.9,I just try to do my best,healthy,female,3.9,7,sentence,FC02_2_arrayMic_0217.wav,arrayMic,,True,0
+6459,zero,healthy,male,3.3,zero,healthy,male,3.3,1,word,MC01_3_arrayMic_0009.wav,arrayMic,,True,0
+3294,You have to expect a few bad calls,healthy,female,3.6,You have to expect a few bad calls,healthy,female,3.6,8,sentence,FC03_3_arrayMic_0202.wav,arrayMic,,True,0
+10055,I scrubbed the floors thoroughly,healthy,male,2.85,I scrubbed the floors thoroughly,healthy,male,2.85,5,sentence,MC04_1_arrayMic_0229.wav,arrayMic,,True,0
+343,dagger,healthy,female,3.3,dagger,healthy,female,3.3,1,word,FC02_2_arrayMic_0075.wav,arrayMic,,True,0
+10012,fair,healthy,male,1.65,fair,healthy,male,1.65,1,word,MC04_1_arrayMic_0058.wav,arrayMic,,True,0
+3970,Twice each day he plays skillfully and with zest upon our small organ,healthy,female,8.25,Twice each day he plays skillfully and with zest upon our small organ,healthy,female,8.25,13,sentence,FC03_1_arrayMic_0109.wav,arrayMic,,True,0
+14976,galore,dysarthria,female,2.7,galore,dysarthria,female,2.7,1,word,F04_2_arrayMic_0027.wav,arrayMic,,True,1
+5749,ride,healthy,male,1.8,ride,healthy,male,1.8,1,word,MC01_2_arrayMic_0200.wav,arrayMic,,True,0
+13179,Jane may earn more money by working hard,dysarthria,male,8.7,Jane may earn more money by working hard,dysarthria,male,8.7,8,sentence,M01_3_arrayMic_0084.wav,arrayMic,,True,1
+435,giving those who observe him a pronounced feeling of the utmost respect,healthy,female,7.5,giving those who observe him a pronounced feeling of the utmost respect,healthy,female,7.5,12,sentence,FC02_2_arrayMic_0103.wav,arrayMic,,True,0
+13606,hair,dysarthria,male,4.2,hair,dysarthria,male,4.2,1,word,M01_1_arrayMic_0037.wav,arrayMic,,True,1
+7694,timber,healthy,male,1.2,timber,healthy,male,1.2,1,word,MC03_2_arrayMic_0102.wav,arrayMic,,True,0
+5660,shoot,healthy,male,2.1,shoot,healthy,male,2.1,1,word,MC01_2_arrayMic_0092.wav,arrayMic,,True,0
+8673,loyal,healthy,male,1.35,loyal,healthy,male,1.35,1,word,MC03_1_arrayMic_0320.wav,arrayMic,,True,0
+2762,The prospect of cutting back spending is an unpleasant one for any governor,healthy,female,7.8,The prospect of cutting back spending is an unpleasant one for any governor,healthy,female,7.8,13,sentence,FC03_2_arrayMic_0114.wav,arrayMic,,True,0
+882,Bagpipes and bongos are musical instruments,healthy,female,4.65,Bagpipes and bongos are musical instruments,healthy,female,4.65,6,sentence,FC02_3_arrayMic_0882.wav,arrayMic,,True,0
+9406,ship,healthy,male,1.35,ship,healthy,male,1.35,1,word,MC04_2_arrayMic_1024.wav,arrayMic,,True,0
+7195,rich,healthy,male,2.85,rich,healthy,male,2.85,1,word,MC01_1_arrayMic_0305.wav,arrayMic,,True,0
+12562,two,dysarthria,male,2.1,two,dysarthria,male,2.1,1,word,M04_2_arrayMic_0104.wav,arrayMic,,True,1
+1512,nice,healthy,female,2.25,nice,healthy,female,2.25,1,word,FC02_3_arrayMic_0229.wav,arrayMic,,True,0
+13009,toot,dysarthria,male,1.95,toot,dysarthria,male,1.95,1,word,M01_3_arrayMic_0143.wav,arrayMic,,True,1
+8569,witch,healthy,male,2.4,witch,healthy,male,2.4,1,word,MC03_1_arrayMic_0131.wav,arrayMic,,True,0
+4671,Help Greg to pick a peck of potatoes,healthy,male,5.25,Help Greg to pick a peck of potatoes,healthy,male,5.25,8,sentence,MC02_2_arrayMic_0007.wav,arrayMic,,True,0
+3308,dock,healthy,female,1.35,dock,healthy,female,1.35,1,word,FC03_3_arrayMic_0041.wav,arrayMic,,True,0
+8314,hem,healthy,male,1.2,hem,healthy,male,1.2,1,word,MC03_1_arrayMic_0388.wav,arrayMic,,True,0
+7913,full,healthy,male,1.65,full,healthy,male,1.65,1,word,MC03_2_arrayMic_0255.wav,arrayMic,,True,0
+1210,fender,healthy,female,2.4,fender,healthy,female,2.4,1,word,FC02_3_arrayMic_0440.wav,arrayMic,,True,0
+344,swarm,healthy,female,3.0,swarm,healthy,female,3.0,1,word,FC02_2_arrayMic_0021.wav,arrayMic,,True,0
+5610,blend,healthy,male,1.8,blend,healthy,male,1.8,1,word,MC01_2_arrayMic_0224.wav,arrayMic,,True,0
+7139,side,healthy,male,3.3,side,healthy,male,3.3,1,word,MC01_1_arrayMic_0159.wav,arrayMic,,True,0
+9597,fill,healthy,male,0.9,fill,healthy,male,0.9,1,word,MC04_2_arrayMic_0819.wav,arrayMic,,True,0
+8777,write,healthy,male,2.55,write,healthy,male,2.55,1,word,MC03_1_arrayMic_0151.wav,arrayMic,,True,0
+4553,knot,healthy,male,2.85,knot,healthy,male,2.85,1,word,MC02_2_arrayMic_0104.wav,arrayMic,,True,0
+12977,trait,dysarthria,male,3.45,trait,dysarthria,male,3.45,1,word,M04_1_arrayMic_0028.wav,arrayMic,,True,1
+2621,We just don't,healthy,female,2.55,We just don't,healthy,female,2.55,3,sentence,FC03_2_arrayMic_0375.wav,arrayMic,,True,0
+4434,chair,healthy,male,2.55,chair,healthy,male,2.55,1,word,MC02_2_arrayMic_0177.wav,arrayMic,,True,0
+9691,Worse luck was still to come,healthy,male,2.85,Worse luck was still to come,healthy,male,2.85,6,sentence,MC04_2_arrayMic_0757.wav,arrayMic,,True,0
+309,knew,healthy,female,3.15,knew,healthy,female,3.15,1,word,FC02_2_arrayMic_0072.wav,arrayMic,,True,0
+11993,shoot,dysarthria,male,1.35,shoot,dysarthria,male,1.35,1,word,M02_1_arrayMic_0149.wav,arrayMic,,True,1
+15825,spit,dysarthria,female,1.8,spit,dysarthria,female,1.8,1,word,F03_3_arrayMic_0189.wav,arrayMic,,True,1
+856,aches,healthy,female,2.4,aches,healthy,female,2.4,1,word,FC02_3_arrayMic_0567.wav,arrayMic,,True,0
+15567,three,dysarthria,female,1.65,three,dysarthria,female,1.65,1,word,F03_2_arrayMic_0040.wav,arrayMic,,True,1
+14020,liar,dysarthria,male,3.15,liar,dysarthria,male,3.15,1,word,M03_2_arrayMic_0325.wav,arrayMic,,True,1
+13016,Are your grades higher or lower than Nancy's,dysarthria,male,7.95,Are your grades higher or lower than Nancy's,dysarthria,male,7.95,8,sentence,M01_3_arrayMic_0056.wav,arrayMic,,True,1
+13181,pit,dysarthria,male,1.65,pit,dysarthria,male,1.65,1,word,M01_3_arrayMic_0281.wav,arrayMic,,True,1
+6269,charm,healthy,male,3.15,charm,healthy,male,3.15,1,word,MC01_3_arrayMic_0176.wav,arrayMic,,True,0
+8326,Don't ask me to carry an oily rag like that,healthy,male,4.2,Don't ask me to carry an oily rag like that,healthy,male,4.2,10,sentence,MC03_1_arrayMic_0096.wav,arrayMic,,True,0
+9500,bed,healthy,male,1.35,bed,healthy,male,1.35,1,word,MC04_2_arrayMic_0912.wav,arrayMic,,True,0
+78,swarm,healthy,female,3.15,swarm,healthy,female,3.15,1,word,FC01_1_arrayMic_0116.wav,arrayMic,,True,0
+5156,shy,healthy,male,3.45,shy,healthy,male,3.45,1,word,MC02_1_arrayMic_0255.wav,arrayMic,,True,0
+8773,top,healthy,male,1.5,top,healthy,male,1.5,1,word,MC03_1_arrayMic_0370.wav,arrayMic,,True,0
+6520,bat,healthy,male,1.5,bat,healthy,male,1.5,1,word,MC01_3_arrayMic_0397.wav,arrayMic,,True,0
+13161,knitting,dysarthria,male,1.95,knitting,dysarthria,male,1.95,1,word,M01_3_arrayMic_0266.wav,arrayMic,,True,1
+10227,Twice each day he plays skillfully and with zest upon our small organ,healthy,male,6.45,Twice each day he plays skillfully and with zest upon our small organ,healthy,male,6.45,13,sentence,MC04_1_arrayMic_0098.wav,arrayMic,,True,0
+13085,witch,dysarthria,male,3.0,witch,dysarthria,male,3.0,1,word,M01_3_arrayMic_0058.wav,arrayMic,,True,1
+10232,glitter,healthy,male,1.35,glitter,healthy,male,1.35,1,word,MC04_1_arrayMic_0474.wav,arrayMic,,True,0
+12403,single,dysarthria,male,1.99,single,dysarthria,male,1.99,1,word,M04_2_arrayMic_0249.wav,arrayMic,,True,1
+15377,sip,dysarthria,female,2.55,sip,dysarthria,female,2.55,1,word,F04_1_arrayMic_0116.wav,arrayMic,,True,1
+7816,geese,healthy,male,1.35,geese,healthy,male,1.35,1,word,MC03_2_arrayMic_0152.wav,arrayMic,,True,0
+13245,leak,dysarthria,male,2.1,leak,dysarthria,male,2.1,1,word,M01_3_arrayMic_0162.wav,arrayMic,,True,1
+10161,Whitecapped waves covered the entire bay,healthy,male,3.75,Whitecapped waves covered the entire bay,healthy,male,3.75,6,sentence,MC04_1_arrayMic_0455.wav,arrayMic,,True,0
+399,we're,healthy,female,2.55,we're,healthy,female,2.55,1,word,FC02_2_arrayMic_0221.wav,arrayMic,,True,0
+657,ease,healthy,female,2.55,ease,healthy,female,2.55,1,word,FC02_3_arrayMic_0543.wav,arrayMic,,True,0
+7206,jungle,healthy,male,3.15,jungle,healthy,male,3.15,1,word,MC01_1_arrayMic_0204.wav,arrayMic,,True,0
+514,You wished to know all about my grandfather,healthy,female,5.55,You wished to know all about my grandfather,healthy,female,5.55,8,sentence,FC02_2_arrayMic_0029.wav,arrayMic,,True,0
+1140,night,healthy,female,2.1,night,healthy,female,2.1,1,word,FC02_3_arrayMic_0395.wav,arrayMic,,True,0
+9728,cake,healthy,male,1.2,cake,healthy,male,1.2,1,word,MC04_1_arrayMic_0270.wav,arrayMic,,True,0
+5706,I called two different painters,healthy,male,3.6,I called two different painters,healthy,male,3.6,5,sentence,MC01_2_arrayMic_0219.wav,arrayMic,,True,0
+9627,rakes,healthy,male,1.2,rakes,healthy,male,1.2,1,word,MC04_2_arrayMic_0848.wav,arrayMic,,True,0
+4888,ate,healthy,male,3.45,ate,healthy,male,3.45,1,word,MC02_1_arrayMic_0197.wav,arrayMic,,True,0
+4545,You want him to do well,healthy,male,3.9,You want him to do well,healthy,male,3.9,6,sentence,MC02_2_arrayMic_0058.wav,arrayMic,,True,0
+7274,zero,healthy,male,2.25,zero,healthy,male,2.25,1,word,MC01_1_arrayMic_0301.wav,arrayMic,,True,0
+5547,much,healthy,male,1.95,much,healthy,male,1.95,1,word,MC01_2_arrayMic_0250.wav,arrayMic,,True,0
+12511,dagger,dysarthria,male,3.12,dagger,dysarthria,male,3.12,1,word,M04_2_arrayMic_0128.wav,arrayMic,,True,1
+8418,knot,healthy,male,1.05,knot,healthy,male,1.05,1,word,MC03_1_arrayMic_0465.wav,arrayMic,,True,0
+15408,select,dysarthria,female,1.65,select,dysarthria,female,1.65,1,word,F04_1_arrayMic_0170.wav,arrayMic,,True,1
+9616,row,healthy,male,1.5,row,healthy,male,1.5,1,word,MC04_2_arrayMic_0809.wav,arrayMic,,True,0
+14004,galore,dysarthria,male,3.45,galore,dysarthria,male,3.45,1,word,M03_2_arrayMic_0154.wav,arrayMic,,True,1
+5785,sin,healthy,male,1.8,sin,healthy,male,1.8,1,word,MC01_2_arrayMic_0130.wav,arrayMic,,True,0
+5560,six,healthy,male,1.65,six,healthy,male,1.65,1,word,MC01_2_arrayMic_0326.wav,arrayMic,,True,0
+5635,part,healthy,male,2.25,part,healthy,male,2.25,1,word,MC01_2_arrayMic_0029.wav,arrayMic,,True,0
+16315,She had your dark suit in greasy wash water all year,dysarthria,female,7.8,She had your dark suit in greasy wash water all year,dysarthria,female,7.8,11,sentence,F03_1_arrayMic_0011.wav,arrayMic,,True,1
+14346,yes,dysarthria,male,2.55,yes,dysarthria,male,2.55,1,word,M03_2_arrayMic_0083.wav,arrayMic,,True,1
+15853,fed,dysarthria,female,2.25,fed,dysarthria,female,2.25,1,word,F03_3_arrayMic_0045.wav,arrayMic,,True,1
+7099,start,healthy,male,3.3,start,healthy,male,3.3,1,word,MC01_1_arrayMic_0268.wav,arrayMic,,True,0
+14912,witty,dysarthria,female,3.6,witty,dysarthria,female,3.6,1,word,F04_2_arrayMic_0134.wav,arrayMic,,True,1
+8685,forward,healthy,male,1.35,forward,healthy,male,1.35,1,word,MC03_1_arrayMic_0244.wav,arrayMic,,True,0
+14241,Day after day some new episode is reported,dysarthria,male,4.65,Day after day some new episode is reported,dysarthria,male,4.65,8,sentence,M03_2_arrayMic_0303.wav,arrayMic,,True,1
+13198,gnaw,dysarthria,male,2.1,gnaw,dysarthria,male,2.1,1,word,M01_3_arrayMic_0055.wav,arrayMic,,True,1
+2802,Worse luck was still to come,healthy,female,3.75,Worse luck was still to come,healthy,female,3.75,6,sentence,FC03_2_arrayMic_0382.wav,arrayMic,,True,0
+4913,You wished to know all about my grandfather,healthy,male,4.5,You wished to know all about my grandfather,healthy,male,4.5,8,sentence,MC02_1_arrayMic_0082.wav,arrayMic,,True,0
+28,troop,healthy,female,3.0,troop,healthy,female,3.0,1,word,FC01_1_arrayMic_0159.wav,arrayMic,,True,0
+6415,aches,healthy,male,3.0,aches,healthy,male,3.0,1,word,MC01_3_arrayMic_0116.wav,arrayMic,,True,0
+15491,Swing your arm as high as you can,dysarthria,female,3.15,Swing your arm as high as you can,dysarthria,female,3.15,8,sentence,F03_2_arrayMic_0159.wav,arrayMic,,True,1
+11983,thigh,dysarthria,male,1.65,thigh,dysarthria,male,1.65,1,word,M02_1_arrayMic_0237.wav,arrayMic,,True,1
+139,yet he still thinks as swiftly as ever,healthy,female,5.1,yet he still thinks as swiftly as ever,healthy,female,5.1,8,sentence,FC01_1_arrayMic_0111.wav,arrayMic,,True,0
+14229,gnaw,dysarthria,male,2.7,gnaw,dysarthria,male,2.7,1,word,M03_2_arrayMic_0146.wav,arrayMic,,True,1
+4497,The results were very disappointing,healthy,male,5.55,The results were very disappointing,healthy,male,5.55,5,sentence,MC02_2_arrayMic_0171.wav,arrayMic,,True,0
+15286,two,dysarthria,female,0.9,two,dysarthria,female,0.9,1,word,F04_1_arrayMic_0040.wav,arrayMic,,True,1
+11712,The misguided souls have lost their way,dysarthria,male,8.85,The misguided souls have lost their way,dysarthria,male,8.85,7,sentence,M02_2_arrayMic_0119.wav,arrayMic,,True,1
+1229,lender,healthy,female,1.95,lender,healthy,female,1.95,1,word,FC02_3_arrayMic_0493.wav,arrayMic,,True,0
+9935,Although always alone we survive,healthy,male,3.45,Although always alone we survive,healthy,male,3.45,5,sentence,MC04_1_arrayMic_0415.wav,arrayMic,,True,0
+8328,slip,healthy,male,1.95,slip,healthy,male,1.95,1,word,MC03_1_arrayMic_0201.wav,arrayMic,,True,0
+122,group,healthy,female,2.4,group,healthy,female,2.4,1,word,FC01_1_arrayMic_0164.wav,arrayMic,,True,0
+2529,litter,healthy,female,1.8,litter,healthy,female,1.8,1,word,FC03_2_arrayMic_0003.wav,arrayMic,,True,0
+9430,dock,healthy,male,1.05,dock,healthy,male,1.05,1,word,MC04_2_arrayMic_0906.wav,arrayMic,,True,0
+3856,torn,healthy,female,1.95,torn,healthy,female,1.95,1,word,FC03_1_arrayMic_0058.wav,arrayMic,,True,0
+15836,dice,dysarthria,female,1.95,dice,dysarthria,female,1.95,1,word,F03_3_arrayMic_0179.wav,arrayMic,,True,1
+4907,steer,healthy,male,3.6,steer,healthy,male,3.6,1,word,MC02_1_arrayMic_0232.wav,arrayMic,,True,0
+15590,leak,dysarthria,female,1.35,leak,dysarthria,female,1.35,1,word,F03_2_arrayMic_0077.wav,arrayMic,,True,1
+11391,beat,dysarthria,male,4.598,beat,dysarthria,male,4.598,1,word,M05_1_arrayMic_0115.wav,arrayMic,,True,1
+14072,This was easy for us,dysarthria,male,3.9,This was easy for us,dysarthria,male,3.9,5,sentence,M03_2_arrayMic_0168.wav,arrayMic,,True,1
+3399,Range was a vital detail,healthy,female,3.45,Range was a vital detail,healthy,female,3.45,5,sentence,FC03_3_arrayMic_0028.wav,arrayMic,,True,0
+15345,no,dysarthria,female,1.5,no,dysarthria,female,1.5,1,word,F04_1_arrayMic_0032.wav,arrayMic,,True,1
+4576,fork,healthy,male,3.15,fork,healthy,male,3.15,1,word,MC02_2_arrayMic_0019.wav,arrayMic,,True,0
+15934,lee,dysarthria,female,2.25,lee,dysarthria,female,2.25,1,word,F03_3_arrayMic_0088.wav,arrayMic,,True,1
+616,Students watched as he got out,healthy,female,3.9,Students watched as he got out,healthy,female,3.9,6,sentence,FC02_3_arrayMic_0126.wav,arrayMic,,True,0
+6506,sticks,healthy,male,2.4,sticks,healthy,male,2.4,1,word,MC01_3_arrayMic_0026.wav,arrayMic,,True,0
+6289,leaks,healthy,male,3.3,leaks,healthy,male,3.3,1,word,MC01_3_arrayMic_0177.wav,arrayMic,,True,0
+9964,cash,healthy,male,1.2,cash,healthy,male,1.2,1,word,MC04_1_arrayMic_0634.wav,arrayMic,,True,0
+470,Twice each day he plays skillfully and with zest upon our small organ,healthy,female,7.5,Twice each day he plays skillfully and with zest upon our small organ,healthy,female,7.5,13,sentence,FC02_2_arrayMic_0125.wav,arrayMic,,True,0
+7893,ail,healthy,male,1.35,ail,healthy,male,1.35,1,word,MC03_2_arrayMic_0222.wav,arrayMic,,True,0
+2719,said,healthy,female,1.95,said,healthy,female,1.95,1,word,FC03_2_arrayMic_0039.wav,arrayMic,,True,0
+11952,loop,dysarthria,male,1.5,loop,dysarthria,male,1.5,1,word,M02_1_arrayMic_0132.wav,arrayMic,,True,1
+7345,pile,healthy,male,3.0,pile,healthy,male,3.0,1,word,MC01_1_arrayMic_0152.wav,arrayMic,,True,0
+1514,We have a big house,healthy,female,3.0,We have a big house,healthy,female,3.0,5,sentence,FC02_3_arrayMic_0463.wav,arrayMic,,True,0
+6447,full,healthy,male,3.3,full,healthy,male,3.3,1,word,MC01_3_arrayMic_0180.wav,arrayMic,,True,0
+9620,seed,healthy,male,1.2,seed,healthy,male,1.2,1,word,MC04_2_arrayMic_0883.wav,arrayMic,,True,0
+2495,shell,healthy,female,1.65,shell,healthy,female,1.65,1,word,FC03_2_arrayMic_0030.wav,arrayMic,,True,0
+7177,bear,healthy,male,3.3,bear,healthy,male,3.3,1,word,MC01_1_arrayMic_0148.wav,arrayMic,,True,0
+16216,sway,dysarthria,female,0.9,sway,dysarthria,female,0.9,1,word,F03_1_arrayMic_0197.wav,arrayMic,,True,1
+15903,walk,dysarthria,female,2.1,walk,dysarthria,female,2.1,1,word,F03_3_arrayMic_0073.wav,arrayMic,,True,1
+11990,feed,dysarthria,male,2.85,feed,dysarthria,male,2.85,1,word,M02_1_arrayMic_0116.wav,arrayMic,,True,1
+11922,tie,dysarthria,male,1.35,tie,dysarthria,male,1.35,1,word,M02_1_arrayMic_0191.wav,arrayMic,,True,1
+8491,All the big baseball players get traded,healthy,male,4.05,All the big baseball players get traded,healthy,male,4.05,7,sentence,MC03_1_arrayMic_0215.wav,arrayMic,,True,0
+4021,form,healthy,female,1.95,form,healthy,female,1.95,1,word,FC03_1_arrayMic_0101.wav,arrayMic,,True,0
+13576,I will lead you,dysarthria,male,5.1,I will lead you,dysarthria,male,5.1,4,sentence,M01_1_arrayMic_0023.wav,arrayMic,,True,1
+369,rocks,healthy,female,3.15,rocks,healthy,female,3.15,1,word,FC02_2_arrayMic_0189.wav,arrayMic,,True,0
+15445,near,dysarthria,female,1.5,near,dysarthria,female,1.5,1,word,F04_1_arrayMic_0155.wav,arrayMic,,True,1
+10176,geese,healthy,male,1.35,geese,healthy,male,1.35,1,word,MC04_1_arrayMic_0643.wav,arrayMic,,True,0
+7814,chap,healthy,male,1.2,chap,healthy,male,1.2,1,word,MC03_2_arrayMic_0200.wav,arrayMic,,True,0
+688,two,healthy,female,1.95,two,healthy,female,1.95,1,word,FC02_3_arrayMic_0189.wav,arrayMic,,True,0
+13151,ate,dysarthria,male,2.7,ate,dysarthria,male,2.7,1,word,M01_3_arrayMic_0137.wav,arrayMic,,True,1
+10192,pad,healthy,male,0.6,pad,healthy,male,0.6,1,word,MC04_1_arrayMic_0235.wav,arrayMic,,True,0
+5575,bitter,healthy,male,1.95,bitter,healthy,male,1.95,1,word,MC01_2_arrayMic_0102.wav,arrayMic,,True,0
+15005,Although always alone we survive,dysarthria,female,7.8,Although always alone we survive,dysarthria,female,7.8,5,sentence,F04_2_arrayMic_0243.wav,arrayMic,,True,1
+11614,pit,dysarthria,male,2.4,pit,dysarthria,male,2.4,1,word,M02_2_arrayMic_0201.wav,arrayMic,,True,1
+11973,trade,dysarthria,male,1.5,trade,dysarthria,male,1.5,1,word,M02_1_arrayMic_0120.wav,arrayMic,,True,1
+5106,hill,healthy,male,4.05,hill,healthy,male,4.05,1,word,MC02_1_arrayMic_0303.wav,arrayMic,,True,0
+16245,ate,dysarthria,female,1.05,ate,dysarthria,female,1.05,1,word,F03_1_arrayMic_0204.wav,arrayMic,,True,1
+10078,ate,healthy,male,1.5,ate,healthy,male,1.5,1,word,MC04_1_arrayMic_0183.wav,arrayMic,,True,0
+15592,spit,dysarthria,female,5.1,spit,dysarthria,female,5.1,1,word,F03_2_arrayMic_0123.wav,arrayMic,,True,1
+890,ache,healthy,female,2.1,ache,healthy,female,2.1,1,word,FC02_3_arrayMic_0720.wav,arrayMic,,True,0
+9855,seeds,healthy,male,1.8,seeds,healthy,male,1.8,1,word,MC04_1_arrayMic_0389.wav,arrayMic,,True,0
+7176,thigh,healthy,male,2.7,thigh,healthy,male,2.7,1,word,MC01_1_arrayMic_0189.wav,arrayMic,,True,0
+10200,quicker,healthy,male,1.35,quicker,healthy,male,1.35,1,word,MC04_1_arrayMic_0437.wav,arrayMic,,True,0
+4868,warm,healthy,male,3.0,warm,healthy,male,3.0,1,word,MC02_1_arrayMic_0077.wav,arrayMic,,True,0
+10082,storm,healthy,male,2.1,storm,healthy,male,2.1,1,word,MC04_1_arrayMic_0076.wav,arrayMic,,True,0
+957,Luke,healthy,female,1.65,Luke,healthy,female,1.65,1,word,FC02_3_arrayMic_0744.wav,arrayMic,,True,0
+3733,toot,healthy,female,1.35,toot,healthy,female,1.35,1,word,FC03_1_arrayMic_0236.wav,arrayMic,,True,0
+13816,he dresses himself in an ancient black frock coat,dysarthria,female,6.15,he dresses himself in an ancient black frock coat,dysarthria,female,6.15,9,sentence,F01_1_arrayMic_0126.wav,arrayMic,,True,1
+96,fee,healthy,female,3.45,fee,healthy,female,3.45,1,word,FC01_1_arrayMic_0070.wav,arrayMic,,True,0
+1055,Begin by trying to speak up more,healthy,female,4.35,Begin by trying to speak up more,healthy,female,4.35,7,sentence,FC02_3_arrayMic_0557.wav,arrayMic,,True,0
+11992,rage,dysarthria,male,1.8,rage,dysarthria,male,1.8,1,word,M02_1_arrayMic_0107.wav,arrayMic,,True,1
+2547,feed,healthy,female,1.35,feed,healthy,female,1.35,1,word,FC03_2_arrayMic_0338.wav,arrayMic,,True,0
+11939,trace,dysarthria,male,1.5,trace,dysarthria,male,1.5,1,word,M02_1_arrayMic_0122.wav,arrayMic,,True,1
+16357,horn,dysarthria,female,1.35,horn,dysarthria,female,1.35,1,word,F03_1_arrayMic_0058.wav,arrayMic,,True,1
+14959,golf,dysarthria,female,2.85,golf,dysarthria,female,2.85,1,word,F04_2_arrayMic_0095.wav,arrayMic,,True,1
+3936,knew,healthy,female,2.7,knew,healthy,female,2.7,1,word,FC03_1_arrayMic_0106.wav,arrayMic,,True,0
+10066,glow,healthy,male,2.25,glow,healthy,male,2.25,1,word,MC04_1_arrayMic_0028.wav,arrayMic,,True,0
+15855,one,dysarthria,female,2.7,one,dysarthria,female,2.7,1,word,F03_3_arrayMic_0018.wav,arrayMic,,True,1
+6323,fold,healthy,male,2.7,fold,healthy,male,2.7,1,word,MC01_3_arrayMic_0296.wav,arrayMic,,True,0
+5092,jungle,healthy,male,3.15,jungle,healthy,male,3.15,1,word,MC02_1_arrayMic_0164.wav,arrayMic,,True,0
+6510,feet,healthy,male,2.55,feet,healthy,male,2.55,1,word,MC01_3_arrayMic_0213.wav,arrayMic,,True,0
+9399,tile,healthy,male,1.35,tile,healthy,male,1.35,1,word,MC04_2_arrayMic_0857.wav,arrayMic,,True,0
+5686,So if anybody solicits by phone make sure you mail the dough to the above,healthy,male,6.15,So if anybody solicits by phone make sure you mail the dough to the above,healthy,male,6.15,15,sentence,MC01_2_arrayMic_0358.wav,arrayMic,,True,0
+3402,fill,healthy,female,2.7,fill,healthy,female,2.7,1,word,FC03_3_arrayMic_0102.wav,arrayMic,,True,0
+1268,The dolphins swam around our boat,healthy,female,4.65,The dolphins swam around our boat,healthy,female,4.65,6,sentence,FC02_3_arrayMic_0088.wav,arrayMic,,True,0
+7251,pad,healthy,male,3.0,pad,healthy,male,3.0,1,word,MC01_1_arrayMic_0147.wav,arrayMic,,True,0
+95,rain,healthy,female,3.0,rain,healthy,female,3.0,1,word,FC01_1_arrayMic_0062.wav,arrayMic,,True,0
+538,coupe,healthy,female,3.3,coupe,healthy,female,3.3,1,word,FC02_2_arrayMic_0204.wav,arrayMic,,True,0
+2680,The wait for work can be very long,healthy,female,4.35,The wait for work can be very long,healthy,female,4.35,8,sentence,FC03_2_arrayMic_0011.wav,arrayMic,,True,0
+13593,bug,dysarthria,male,4.05,bug,dysarthria,male,4.05,1,word,M01_1_arrayMic_0030.wav,arrayMic,,True,1
+14871,write,dysarthria,female,4.65,write,dysarthria,female,4.65,1,word,F04_2_arrayMic_0066.wav,arrayMic,,True,1
+10149,hill,healthy,male,1.65,hill,healthy,male,1.65,1,word,MC04_1_arrayMic_0272.wav,arrayMic,,True,0
+7863,I tell you it was wonderful,healthy,male,2.55,I tell you it was wonderful,healthy,male,2.55,6,sentence,MC03_2_arrayMic_0097.wav,arrayMic,,True,0
+16172,Are your grades higher or lower than Nancy's,dysarthria,female,3.45,Are your grades higher or lower than Nancy's,dysarthria,female,3.45,8,sentence,F03_1_arrayMic_0182.wav,arrayMic,,True,1
+3357,dial,healthy,female,1.35,dial,healthy,female,1.35,1,word,FC03_3_arrayMic_0110.wav,arrayMic,,True,0
+12039,meat,dysarthria,male,1.8,meat,dysarthria,male,1.8,1,word,M02_1_arrayMic_0095.wav,arrayMic,,True,1
+3658,no,healthy,female,2.4,no,healthy,female,2.4,1,word,FC03_1_arrayMic_0260.wav,arrayMic,,True,0
+13117,train,dysarthria,male,3.15,train,dysarthria,male,3.15,1,word,M01_3_arrayMic_0016.wav,arrayMic,,True,1
+3717,A roll of wire lay near the wall,healthy,female,4.2,A roll of wire lay near the wall,healthy,female,4.2,8,sentence,FC03_1_arrayMic_0322.wav,arrayMic,,True,0
+11611,thorn,dysarthria,male,3.6,thorn,dysarthria,male,3.6,1,word,M02_2_arrayMic_0223.wav,arrayMic,,True,1
+361,three,healthy,female,3.3,three,healthy,female,3.3,1,word,FC02_2_arrayMic_0148.wav,arrayMic,,True,0
+10242,trait,healthy,male,2.1,trait,healthy,male,2.1,1,word,MC04_1_arrayMic_0024.wav,arrayMic,,True,0
+7278,You're used to being on the field,healthy,male,5.1,You're used to being on the field,healthy,male,5.1,7,sentence,MC01_1_arrayMic_0146.wav,arrayMic,,True,0
+5056,She wore warm fleecy woolen overalls,healthy,male,5.25,She wore warm fleecy woolen overalls,healthy,male,5.25,6,sentence,MC02_1_arrayMic_0367.wav,arrayMic,,True,0
+12894,rain,dysarthria,male,2.55,rain,dysarthria,male,2.55,1,word,M04_1_arrayMic_0095.wav,arrayMic,,True,1
+15522,Students watched as he got out,dysarthria,female,3.45,Students watched as he got out,dysarthria,female,3.45,6,sentence,F03_2_arrayMic_0142.wav,arrayMic,,True,1
+7082,foxtrot,healthy,male,3.45,foxtrot,healthy,male,3.45,1,word,MC01_1_arrayMic_0275.wav,arrayMic,,True,0
+16180,Grandfather likes to be modern in his language,dysarthria,female,4.05,Grandfather likes to be modern in his language,dysarthria,female,4.05,8,sentence,F03_1_arrayMic_0055.wav,arrayMic,,True,1
+8574,seeds,healthy,male,1.65,seeds,healthy,male,1.65,1,word,MC03_1_arrayMic_0293.wav,arrayMic,,True,0
+13996,left,dysarthria,male,3.0,left,dysarthria,male,3.0,1,word,M03_2_arrayMic_0418.wav,arrayMic,,True,1
+3855,kitten,healthy,female,2.4,kitten,healthy,female,2.4,1,word,FC03_1_arrayMic_0281.wav,arrayMic,,True,0
+15323,wish,dysarthria,female,1.35,wish,dysarthria,female,1.35,1,word,F04_1_arrayMic_0138.wav,arrayMic,,True,1
+13280,Nothing has been done yet to take advantage of the enabling legislation,dysarthria,male,13.35,Nothing has been done yet to take advantage of the enabling legislation,dysarthria,male,13.35,12,sentence,M01_3_arrayMic_0191.wav,arrayMic,,True,1
+12569,air,dysarthria,male,2.1,air,dysarthria,male,2.1,1,word,M04_2_arrayMic_0097.wav,arrayMic,,True,1
+13990,bread,dysarthria,male,2.7,bread,dysarthria,male,2.7,1,word,M03_2_arrayMic_0417.wav,arrayMic,,True,1
+2671,bill,healthy,female,1.35,bill,healthy,female,1.35,1,word,FC03_2_arrayMic_0240.wav,arrayMic,,True,0
+746,Wages are a key issue,healthy,female,4.05,Wages are a key issue,healthy,female,4.05,5,sentence,FC02_3_arrayMic_0908.wav,arrayMic,,True,0
+14860,lock,dysarthria,female,3.45,lock,dysarthria,female,3.45,1,word,F04_2_arrayMic_0233.wav,arrayMic,,True,1
+4971,reek,healthy,male,3.45,reek,healthy,male,3.45,1,word,MC02_1_arrayMic_0289.wav,arrayMic,,True,0
+16213,I was conscious all the time,dysarthria,female,2.55,I was conscious all the time,dysarthria,female,2.55,6,sentence,F03_1_arrayMic_0195.wav,arrayMic,,True,1
+8543,left,healthy,male,1.5,left,healthy,male,1.5,1,word,MC03_1_arrayMic_0448.wav,arrayMic,,True,0
+11441,read ,dysarthria,male,2.879,read,dysarthria,male,2.879,1,word,M05_1_arrayMic_0038.wav,arrayMic,,True,1
+1060,tile,healthy,female,2.4,tile,healthy,female,2.4,1,word,FC02_3_arrayMic_0581.wav,arrayMic,,True,0
+5053,spit,healthy,male,2.85,spit,healthy,male,2.85,1,word,MC02_1_arrayMic_0349.wav,arrayMic,,True,0
+7340,no,healthy,male,2.55,no,healthy,male,2.55,1,word,MC01_1_arrayMic_0177.wav,arrayMic,,True,0
+40,hear,healthy,female,3.3,hear,healthy,female,3.3,1,word,FC01_1_arrayMic_0138.wav,arrayMic,,True,0
+12510,briar,dysarthria,male,4.88,briar,dysarthria,male,4.88,1,word,M04_2_arrayMic_0185.wav,arrayMic,,True,1
+13630,born,dysarthria,male,4.2,born,dysarthria,male,4.2,1,word,M01_1_arrayMic_0067.wav,arrayMic,,True,1
+9393,is,healthy,male,1.05,is,healthy,male,1.05,1,word,MC04_2_arrayMic_0842.wav,arrayMic,,True,0
+12365,I was conscious all the time,dysarthria,male,6.9,I was conscious all the time,dysarthria,male,6.9,6,sentence,M04_2_arrayMic_0155.wav,arrayMic,,True,1
+851,peach,healthy,female,1.65,peach,healthy,female,1.65,1,word,FC02_3_arrayMic_0831.wav,arrayMic,,True,0
+6377,seat,healthy,male,2.7,seat,healthy,male,2.7,1,word,MC01_3_arrayMic_0118.wav,arrayMic,,True,0
+7786,Critical equipment needs proper maintenance,healthy,male,3.3,Critical equipment needs proper maintenance,healthy,male,3.3,5,sentence,MC03_2_arrayMic_0037.wav,arrayMic,,True,0
+14222,He wrapped the package hastily,dysarthria,male,3.75,He wrapped the package hastily,dysarthria,male,3.75,5,sentence,M03_2_arrayMic_0329.wav,arrayMic,,True,1
+358,menu,healthy,female,2.7,menu,healthy,female,2.7,1,word,FC02_2_arrayMic_0262.wav,arrayMic,,True,0
+15820,dread,dysarthria,female,2.25,dread,dysarthria,female,2.25,1,word,F03_3_arrayMic_0008.wav,arrayMic,,True,1
+9483,nine,healthy,male,1.35,nine,healthy,male,1.35,1,word,MC04_2_arrayMic_0692.wav,arrayMic,,True,0
+13569,rain,dysarthria,male,5.55,rain,dysarthria,male,5.55,1,word,M01_1_arrayMic_0038.wav,arrayMic,,True,1
+1093,quebec,healthy,female,2.7,quebec,healthy,female,2.7,1,word,FC02_3_arrayMic_0096.wav,arrayMic,,True,0
+10253,You can ride stagecoach,healthy,male,2.25,You can ride stagecoach,healthy,male,2.25,4,sentence,MC04_1_arrayMic_0396.wav,arrayMic,,True,0
+7191,fate,healthy,male,3.3,fate,healthy,male,3.3,1,word,MC01_1_arrayMic_0169.wav,arrayMic,,True,0
+3305,tile,healthy,female,1.65,tile,healthy,female,1.65,1,word,FC03_3_arrayMic_0080.wav,arrayMic,,True,0
+11962,light,dysarthria,male,1.2,light,dysarthria,male,1.2,1,word,M02_1_arrayMic_0189.wav,arrayMic,,True,1
+3886,down,healthy,female,1.95,down,healthy,female,1.95,1,word,FC03_1_arrayMic_0014.wav,arrayMic,,True,0
+505,troop,healthy,female,4.2,troop,healthy,female,4.2,1,word,FC02_2_arrayMic_0264.wav,arrayMic,,True,0
+9902,A quick touchdown resulted,healthy,male,2.55,A quick touchdown resulted,healthy,male,2.55,4,sentence,MC04_1_arrayMic_0518.wav,arrayMic,,True,0
+8457,pit,healthy,male,1.2,pit,healthy,male,1.2,1,word,MC03_1_arrayMic_0384.wav,arrayMic,,True,0
+357,swarm,healthy,female,3.6,swarm,healthy,female,3.6,1,word,FC02_2_arrayMic_0055.wav,arrayMic,,True,0
+4885,thorn,healthy,male,3.3,thorn,healthy,male,3.3,1,word,MC02_1_arrayMic_0348.wav,arrayMic,,True,0
+12930,yet he still thinks as swiftly as ever,dysarthria,male,9.45,yet he still thinks as swiftly as ever,dysarthria,male,9.45,8,sentence,M04_1_arrayMic_0047.wav,arrayMic,,True,1
+10287,tango,healthy,male,1.65,tango,healthy,male,1.65,1,word,MC04_1_arrayMic_0397.wav,arrayMic,,True,0
+10310,spain,healthy,male,1.5,spain,healthy,male,1.5,1,word,MC04_1_arrayMic_0356.wav,arrayMic,,True,0
+8395,sit,healthy,male,1.2,sit,healthy,male,1.2,1,word,MC03_1_arrayMic_0487.wav,arrayMic,,True,0
+15577,foxtrot,dysarthria,female,2.229,foxtrot,dysarthria,female,2.229,1,word,F03_2_arrayMic_0145.wav,arrayMic,,True,1
+12001,down,dysarthria,male,1.35,down,dysarthria,male,1.35,1,word,M02_1_arrayMic_0084.wav,arrayMic,,True,1
+16288,gnaw,dysarthria,female,2.25,gnaw,dysarthria,female,2.25,1,word,F03_1_arrayMic_0130.wav,arrayMic,,True,1
+9635,seat,healthy,male,1.05,seat,healthy,male,1.05,1,word,MC04_2_arrayMic_0841.wav,arrayMic,,True,0
+4628,Ned,healthy,male,3.0,Ned,healthy,male,3.0,1,word,MC02_2_arrayMic_0008.wav,arrayMic,,True,0
+4709,shred,healthy,male,3.45,shred,healthy,male,3.45,1,word,MC02_2_arrayMic_0139.wav,arrayMic,,True,0
+5849,lick,healthy,male,1.8,lick,healthy,male,1.8,1,word,MC01_2_arrayMic_0008.wav,arrayMic,,True,0
+3266,ate,healthy,female,1.65,ate,healthy,female,1.65,1,word,FC03_3_arrayMic_0090.wav,arrayMic,,True,0
+625,grow,healthy,female,2.4,grow,healthy,female,2.4,1,word,FC02_3_arrayMic_0948.wav,arrayMic,,True,0
+430,share,healthy,female,3.3,share,healthy,female,3.3,1,word,FC02_2_arrayMic_0124.wav,arrayMic,,True,0
+14227,know,dysarthria,male,2.55,know,dysarthria,male,2.55,1,word,M03_2_arrayMic_0130.wav,arrayMic,,True,1
+5877,pit,healthy,male,2.1,pit,healthy,male,2.1,1,word,MC01_2_arrayMic_0049.wav,arrayMic,,True,0
+488,beat,healthy,female,3.6,beat,healthy,female,3.6,1,word,FC02_2_arrayMic_0047.wav,arrayMic,,True,0
+14221,part,dysarthria,male,3.0,part,dysarthria,male,3.0,1,word,M03_2_arrayMic_0253.wav,arrayMic,,True,1
+10118,yes,healthy,male,1.65,yes,healthy,male,1.65,1,word,MC04_1_arrayMic_0390.wav,arrayMic,,True,0
+7068,Where were you while we were away,healthy,male,4.8,Where were you while we were away,healthy,male,4.8,7,sentence,MC01_1_arrayMic_0223.wav,arrayMic,,True,0
+4815,fate,healthy,male,3.0,fate,healthy,male,3.0,1,word,MC02_1_arrayMic_0165.wav,arrayMic,,True,0
+4893,pit,healthy,male,3.3,pit,healthy,male,3.3,1,word,MC02_1_arrayMic_0258.wav,arrayMic,,True,0
+5871,one,healthy,male,2.4,one,healthy,male,2.4,1,word,MC01_2_arrayMic_0115.wav,arrayMic,,True,0
+4974,spark,healthy,male,3.15,spark,healthy,male,3.15,1,word,MC02_1_arrayMic_0284.wav,arrayMic,,True,0
+16224,store,dysarthria,female,1.35,store,dysarthria,female,1.35,1,word,F03_1_arrayMic_0080.wav,arrayMic,,True,1
+16263,bit,dysarthria,female,1.35,bit,dysarthria,female,1.35,1,word,F03_1_arrayMic_0078.wav,arrayMic,,True,1
+3666,stick,healthy,female,2.85,stick,healthy,female,2.85,1,word,FC03_1_arrayMic_0072.wav,arrayMic,,True,0
+13113,rocks,dysarthria,male,2.85,rocks,dysarthria,male,2.85,1,word,M01_3_arrayMic_0131.wav,arrayMic,,True,1

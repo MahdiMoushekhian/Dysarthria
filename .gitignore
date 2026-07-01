@@ -1,0 +1,49 @@
+# Local datasets - do not upload
+datasets/
+data/
+raw_data/
+
+# Audio files
+*.wav
+*.flac
+*.mp3
+*.m4a
+
+# Dataset/archive files
+*.parquet
+*.tar
+*.tar.gz
+*.tar.bz2
+*.zip
+*.7z
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Jupyter / cache
+.cache/
+*.log
+
+# Model/checkpoint files
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Large generated arrays/features
+*.npy
+*.npz
+
+# Environment secrets
+.env
+
+# Optional local outputs
+outputs/models/
+outputs/checkpoints/

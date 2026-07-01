@@ -1,0 +1,5 @@
+,pred_very_low,pred_low,pred_medium,pred_high
+true_very_low,10761,3740,2930,3914
+true_low,2150,5216,1878,4180
+true_medium,3224,1974,3406,2106
+true_high,1062,1035,4193,5451
