@@ -155,31 +155,9 @@ Then open the main notebook and run the cells step by step.
 
 For debugging, use a quick-scan mode or a small subset of the data before running the full dataset.
 
-## Development Workflow
-
-Recommended workflow:
-
-```bash
-git status
-git add .
-git commit -m "Describe the change"
-```
-
-Before making major changes with an AI coding assistant or Codex, create a separate branch:
-
-```bash
-git checkout -b codex-debug
-```
-
-After the changes are reviewed and tested, merge them back into the main branch.
-
 ## Current Status
 
 This project is under active development.
 
-The current priority is to debug the dataset pipeline and identify why the reproduced results are not close to the reference paper results.
-
 ## License
-
-This repository does not include the original datasets.
 
