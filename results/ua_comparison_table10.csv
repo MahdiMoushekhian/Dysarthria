@@ -1,0 +1,6 @@
+Model,Acc%,Prec%,Rec%,F1%,Note
+Tripathi et al.,31.0,36,31.0,30.0,"k=4, all mics"
+Paper k=2 all,59.0,58,59.0,58.0,"k=2, all mics"
+Paper k=2 best,65.0,60,69.8,62.7,"k=2, B1+CW, 12 participants"
+Ours k=4,35.5,-,-,-,Quick=True
+Ours k=2,51.6,100.0,51.6,68.1,Quick=True

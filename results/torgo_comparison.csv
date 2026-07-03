@@ -1,0 +1,7 @@
+Step,Group,Paper Target,Our Result %
+Stage1 ANN+MFCC,Sentence,99%,100.0
+Stage1 ANN+MFCC,Word,99%,93.33
+Stage2 k=3,Sentence,87%,71.1
+Stage2 k=3,Word,84%,63.1
+Stage2 k=2,Sentence,91%,57.9
+Stage2 k=2,Word,85%,55.7
