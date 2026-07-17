@@ -1,0 +1,12 @@
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+seaborn>=0.13
+tqdm>=4.66
+librosa>=0.10.2
+soundfile>=0.12.1
+datasets>=2.20
+kneed>=0.8.5
+scikit-learn>=1.5
+tensorflow>=2.16
+ipython>=8.0
