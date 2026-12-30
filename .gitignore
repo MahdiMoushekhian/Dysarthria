@@ -47,3 +47,7 @@ env/
 # Optional local outputs
 outputs/models/
 outputs/checkpoints/
+
+# Notebooks: only the final one is published
+*.ipynb
+!notebooks/Dysarthria_Final.ipynb
